@@ -1,0 +1,1 @@
+I'm not really used to conversations on github wiki... I have also added a gitter badge (it would be the first time I use gitter so I have no opinion on it, you can choose what you prefer between here and gitter)
